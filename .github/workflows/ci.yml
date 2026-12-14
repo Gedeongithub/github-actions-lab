@@ -3,7 +3,7 @@ name: Java CI with gradle
 on:
   push:
     branches:
-      - main
+      - feature/test-ci
   pull_request:
     types:
       - opened
@@ -22,7 +22,7 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Setup JDK 17
-        uses: actions/setup-java@4
+        uses: actions/setup-java@v4
         with:
           java-version: '17'
           distribution: 'temurin'
